@@ -52,7 +52,7 @@ Turn this photo into a looping animated GIF: the pet tilts its head to one side,
 
 <table><tr><th>Before</th><th>GPT Image 2.6 GIF</th></tr><tr><td><img src="images/gif-chibi-sticker-wave-before.webp" width="260" alt="Photo to Waving Chibi Sticker GIF · Before"></td><td><img src="images/gif-chibi-sticker-wave-after.webp" width="260" alt="Photo to Waving Chibi Sticker GIF · GPT Image 2.6 GIF"></td></tr></table>
 
-Turns the person in a photo into an animated chibi sticker: big head, bold outlines and a white die-cut border, waving hello and then giving a thumbs up. Hairstyle, glasses and outfit colors carry over. The background comes out plain white or light grey, not transparent, so cut it out before using it as a chat sticker.
+Turns the person in a photo into an animated chibi sticker: big head, bold outlines and a white die-cut border, waving hello and then giving a thumbs up. Hairstyle, glasses and outfit colors carry over. The prompt asks for a light grey background, but this GIF came back transparent: the request didn't set a background, so the model chose. Check yours before using it as a chat sticker.
 
 ```text
 Turn the person in this photo into a cute chibi cartoon sticker with a thick white die-cut border on a plain light grey background, and animate it as a looping GIF: the character waves hello, gives a thumbs up, then returns to the first pose. Keep their hairstyle, glasses and outfit colors recognizable in every frame.
@@ -76,7 +76,7 @@ Turn this photo into a looping reaction GIF: the person puts on a pair of black 
 
 <table><tr><th>Before</th><th>GPT Image 2.6 GIF</th></tr><tr><td><img src="images/gif-product-360-spin-before.webp" width="260" alt="Product Photo to 360° Spin GIF · Before"></td><td><img src="images/gif-product-360-spin-after.webp" width="260" alt="Product Photo to 360° Spin GIF · GPT Image 2.6 GIF"></td></tr></table>
 
-Turns one product photo into a turntable GIF that spins the product a full turn on a plain grey background, for listings, social posts and product pages. A spin is the hardest motion here: in our tests two of three runs jumped back mid-turn until the prompt asked for 40 degrees per frame, so watch the loop and run it again if it stutters. The model also invents the sides it cannot see, so check the back before you publish.
+Turns one product photo into a turntable-style GIF that shows the product from several sides on a plain grey background, for listings, social posts and product pages. A spin is the hardest motion here. This GIF doesn't make the full turn the prompt asks for: it reaches the front in the fourth frame, swings back in the fifth and ends just past the heel. The model also invents the sides it cannot see, so watch the loop, run it again if it jumps, and check the back before you publish.
 
 ```text
 Turn this product photo into a looping animated GIF of the product on a turntable against a plain light grey background, turning one full circle in the same direction: each frame turns it about 40 degrees further than the frame before, so the frames play as one smooth spin. Keep its shape, colors, materials and any text the same, and keep the lighting and camera still.
@@ -100,7 +100,7 @@ Turn this product photo into a looping animated GIF: a soft band of light sweeps
 
 <table><tr><th>Before</th><th>GPT Image 2.6 GIF</th></tr><tr><td><img src="images/gif-drawing-comes-alive-before.webp" width="260" alt="Drawing Comes to Life GIF · Before"></td><td><img src="images/gif-drawing-comes-alive-after.webp" width="260" alt="Drawing Comes to Life GIF · GPT Image 2.6 GIF"></td></tr></table>
 
-Animates a sketch or doodle while keeping it a drawing: the character blinks, makes one small move and settles back. Line style and paper texture stay, and no color is added. Works for kids' drawings, sketchbook pages and mascot sketches with one clear character.
+Animates a sketch or doodle while keeping it a drawing: the character blinks, makes one small move and settles back, and no color is added. The prompt asks to keep the line weight and paper, but in this GIF the owl is drawn again: larger, with heavier lines, whiter paper and small motion marks. Works for kids' drawings, sketchbook pages and mascot sketches with one clear character.
 
 ```text
 Bring this drawing to life as a looping animated GIF: the character blinks, makes one small friendly move such as a wave or a flap, and settles back into its starting pose. Keep the drawing style, line weight and paper texture exactly as they are, and don't add color.
@@ -112,7 +112,7 @@ Bring this drawing to life as a looping animated GIF: the character blinks, make
 
 <table><tr><th>Before</th><th>GPT Image 2.6 GIF</th></tr><tr><td><img src="images/gif-cinemagraph-before.webp" width="260" alt="Photo to Cinemagraph GIF · Before"></td><td><img src="images/gif-cinemagraph-after.webp" width="260" alt="Photo to Cinemagraph GIF · GPT Image 2.6 GIF"></td></tr></table>
 
-Makes a cinemagraph: one or two natural things move, such as steam, water, rain or leaves, while the rest of the photo stays frozen. It works best on photos with something that would naturally drift or flow, and gives a calm, eye-catching loop for social posts.
+Makes a cinemagraph: one or two natural things move, such as steam, water, rain or leaves, while the rest of the photo should stay frozen. In this GIF the steam drifts as asked, but the whole picture shimmers a little too. It works best on photos with something that would naturally drift or flow, and gives a calm, eye-catching loop for social posts.
 
 ```text
 Turn this photo into a cinemagraph-style looping GIF: only small natural things move, such as rising steam, flowing water, falling rain or leaves swaying in the wind. Everything else stays perfectly still, and the last frame flows smoothly back into the first.
